@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services | Vested Gold Management</title>
+  <meta name="description" content="VGM's core service areas: Program Management, Compliance & Auditing, Contract Administration, Workforce Development, and Billing & Claims Management." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">VGM</div>
+        <div class="logo-text">
+          <span class="logo-name">Vested Gold Management</span>
+          <span class="logo-tagline">Program Management &amp; Compliance</span>
+        </div>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li class="nav-dropdown">
+          <a href="services.html" class="active">Services</a>
+          <ul class="dropdown-menu">
+            <li><a href="#program-management">Program Management</a></li>
+            <li><a href="#compliance">Compliance &amp; Auditing</a></li>
+            <li><a href="#contract-admin">Contract Administration</a></li>
+            <li><a href="#workforce">Workforce Development &amp; Outreach</a></li>
+            <li><a href="#billing">Billing &amp; Claims Management</a></li>
+          </ul>
+        </li>
+        <li><a href="past-performance.html">Past Performance</a></li>
+        <li><a href="clients.html">Clients</a></li>
+        <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+      </ul>
+      <div class="nav-toggle" id="navToggle">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-content">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <span>Services</span>
+      </div>
+      <span class="section-eyebrow">What We Do</span>
+      <h1>Core Service Areas</h1>
+      <p>Precision-driven solutions for the public-sector programs that carry the most risk, require the most accountability, and demand the most from their management teams.</p>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES NAV ===== -->
+  <div style="background:#fff; border-bottom:1px solid var(--border); position:sticky; top:80px; z-index:99;">
+    <div style="max-width:1280px; margin:0 auto; padding:0 2rem; display:flex; gap:0; overflow-x:auto;">
+      <a href="#program-management" style="flex-shrink:0; padding:1rem 1.25rem; font-size:0.8rem; font-weight:600; color:var(--gray); border-bottom:3px solid transparent; text-transform:uppercase; letter-spacing:0.5px; transition:all 0.2s; white-space:nowrap;"
+         onmouseover="this.style.color='var(--navy)'; this.style.borderBottomColor='var(--gold)'"
+         onmouseout="this.style.color='var(--gray)'; this.style.borderBottomColor='transparent'">
+        Program Management
+      </a>
+      <a href="#compliance" style="flex-shrink:0; padding:1rem 1.25rem; font-size:0.8rem; font-weight:600; color:var(--gray); border-bottom:3px solid transparent; text-transform:uppercase; letter-spacing:0.5px; transition:all 0.2s; white-space:nowrap;"
+         onmouseover="this.style.color='var(--navy)'; this.style.borderBottomColor='var(--gold)'"
+         onmouseout="this.style.color='var(--gray)'; this.style.borderBottomColor='transparent'">
+        Compliance &amp; Auditing
+      </a>
+      <a href="#contract-admin" style="flex-shrink:0; padding:1rem 1.25rem; font-size:0.8rem; font-weight:600; color:var(--gray); border-bottom:3px solid transparent; text-transform:uppercase; letter-spacing:0.5px; transition:all 0.2s; white-space:nowrap;"
+         onmouseover="this.style.color='var(--navy)'; this.style.borderBottomColor='var(--gold)'"
+         onmouseout="this.style.color='var(--gray)'; this.style.borderBottomColor='transparent'">
+        Contract Administration
+      </a>
+      <a href="#workforce" style="flex-shrink:0; padding:1rem 1.25rem; font-size:0.8rem; font-weight:600; color:var(--gray); border-bottom:3px solid transparent; text-transform:uppercase; letter-spacing:0.5px; transition:all 0.2s; white-space:nowrap;"
+         onmouseover="this.style.color='var(--navy)'; this.style.borderBottomColor='var(--gold)'"
+         onmouseout="this.style.color='var(--gray)'; this.style.borderBottomColor='transparent'">
+        Workforce Development
+      </a>
+      <a href="#billing" style="flex-shrink:0; padding:1rem 1.25rem; font-size:0.8rem; font-weight:600; color:var(--gray); border-bottom:3px solid transparent; text-transform:uppercase; letter-spacing:0.5px; transition:all 0.2s; white-space:nowrap;"
+         onmouseover="this.style.color='var(--navy)'; this.style.borderBottomColor='var(--gold)'"
+         onmouseout="this.style.color='var(--gray)'; this.style.borderBottomColor='transparent'">
+        Billing &amp; Claims
+      </a>
+    </div>
+  </div>
+
+  <!-- ===== SERVICE DETAILS ===== -->
+  <section>
+    <div class="section-container">
+
+      <!-- Program Management -->
+      <div class="service-detail" id="program-management">
+        <div class="service-detail-content">
+          <span class="section-eyebrow">Service 01</span>
+          <div class="gold-bar"></div>
+          <h2>Program Management</h2>
+          <p>
+            Complex public-sector programs don't manage themselves. VGM provides end-to-end program management support for multi-million dollar government initiatives — establishing structure, enforcing accountability, and ensuring delivery against scope, schedule, and budget.
+          </p>
+          <p>
+            We are brought in to stabilize struggling programs, stand up new PMOs, and provide ongoing oversight that satisfies both the program owner and the oversight bodies watching from above.
+          </p>
+          <ul class="service-bullets">
+            <li>Program Management Office (PMO) establishment and support</li>
+            <li>Schedule development, monitoring, and recovery planning</li>
+            <li>Budget tracking, cost control, and forecasting</li>
+            <li>Risk identification, assessment, and mitigation planning</li>
+            <li>Stakeholder coordination and reporting</li>
+            <li>Program documentation and records management</li>
+            <li>Quality management and performance monitoring</li>
+          </ul>
+        </div>
+        <div class="service-detail-visual">
+          <h4>Key Deliverables</h4>
+          <div class="deliverables-list">
+            <div class="deliverable-item">📊 Program Master Schedule</div>
+            <div class="deliverable-item">💼 PMO Setup &amp; Governance Framework</div>
+            <div class="deliverable-item">📋 Monthly Status Reports</div>
+            <div class="deliverable-item">⚠️ Risk Register &amp; Mitigation Plans</div>
+            <div class="deliverable-item">📈 Cost/Schedule Performance Reports</div>
+            <div class="deliverable-item">📁 Document Control System</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Compliance & Auditing -->
+      <div class="service-detail" id="compliance">
+        <div class="service-detail-content">
+          <span class="section-eyebrow">Service 02</span>
+          <div class="gold-bar"></div>
+          <h2>Compliance &amp; Auditing</h2>
+          <p>
+            In government work, compliance isn't optional — and neither is being prepared when auditors arrive. VGM identifies compliance gaps before they become findings, designs corrective action plans, and ensures your program is audit-ready at all times.
+          </p>
+          <p>
+            We work across federal, state, and local regulatory frameworks — from FTA requirements to grant compliance to internal financial controls. If your program is under scrutiny, we know how to respond.
+          </p>
+          <ul class="service-bullets">
+            <li>Federal, state, and local compliance assessments</li>
+            <li>FTA, FHWA, HUD, and other agency-specific compliance</li>
+            <li>Internal control assessment and design</li>
+            <li>Audit preparation and corrective action planning</li>
+            <li>Policies and procedures development</li>
+            <li>Compliance monitoring and reporting systems</li>
+            <li>Staff training and capacity building</li>
+          </ul>
+        </div>
+        <div class="service-detail-visual">
+          <h4>Key Deliverables</h4>
+          <div class="deliverables-list">
+            <div class="deliverable-item">🔍 Compliance Gap Analysis Report</div>
+            <div class="deliverable-item">📋 Corrective Action Plan (CAP)</div>
+            <div class="deliverable-item">🏛️ Internal Controls Framework</div>
+            <div class="deliverable-item">📖 Policies &amp; Procedures Manual</div>
+            <div class="deliverable-item">✅ Audit Readiness Assessment</div>
+            <div class="deliverable-item">📊 Compliance Monitoring Dashboard</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contract Administration -->
+      <div class="service-detail" id="contract-admin">
+        <div class="service-detail-content">
+          <span class="section-eyebrow">Service 03</span>
+          <div class="gold-bar"></div>
+          <h2>Contract Administration</h2>
+          <p>
+            Effective contract administration is the difference between a project that finishes on time and one that ends in litigation. VGM provides rigorous, documentation-heavy contract oversight that protects the program owner's interests throughout the life of the contract.
+          </p>
+          <p>
+            From change order management to contractor performance evaluation to claims resolution, we manage every dimension of the contractual relationship with precision.
+          </p>
+          <ul class="service-bullets">
+            <li>Contract scope management and change order review</li>
+            <li>Contractor performance monitoring and evaluation</li>
+            <li>Notice management and contractual correspondence</li>
+            <li>Claims review, analysis, and resolution support</li>
+            <li>Subcontractor compliance and oversight</li>
+            <li>Contract closeout administration</li>
+            <li>Dispute resolution and negotiation support</li>
+          </ul>
+        </div>
+        <div class="service-detail-visual">
+          <h4>Key Deliverables</h4>
+          <div class="deliverables-list">
+            <div class="deliverable-item">📄 Change Order Log &amp; Analysis</div>
+            <div class="deliverable-item">📊 Contractor Performance Reports</div>
+            <div class="deliverable-item">📬 Contractual Correspondence Files</div>
+            <div class="deliverable-item">⚖️ Claims Analysis &amp; Position Papers</div>
+            <div class="deliverable-item">✅ Subcontractor Compliance Reports</div>
+            <div class="deliverable-item">📁 Contract Closeout Package</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Workforce Development -->
+      <div class="service-detail" id="workforce">
+        <div class="service-detail-content">
+          <span class="section-eyebrow">Service 04</span>
+          <div class="gold-bar"></div>
+          <h2>Workforce Development &amp; Outreach</h2>
+          <p>
+            Government programs carry equity obligations — and meeting them requires more than good intentions. VGM designs and manages DBE, MBE, WBE, and small business participation programs that actually work: from goal-setting through outreach, tracking, and compliance reporting.
+          </p>
+          <p>
+            We run outreach events, certify vendor eligibility, track participation in real time, and produce the reports that regulators and funding agencies need to see.
+          </p>
+          <ul class="service-bullets">
+            <li>DBE/MBE/WBE/SBE program design and administration</li>
+            <li>Participation goal development and methodology</li>
+            <li>Outreach events, vendor fairs, and capacity building</li>
+            <li>Subcontractor utilization tracking and reporting</li>
+            <li>Good faith effort documentation and review</li>
+            <li>Workforce hiring and EEO program compliance</li>
+            <li>Community benefit agreement monitoring</li>
+          </ul>
+        </div>
+        <div class="service-detail-visual">
+          <h4>Key Deliverables</h4>
+          <div class="deliverables-list">
+            <div class="deliverable-item">🎯 DBE/SBE Participation Goals Report</div>
+            <div class="deliverable-item">📣 Outreach Event Management &amp; Summary</div>
+            <div class="deliverable-item">📊 Subcontractor Utilization Reports</div>
+            <div class="deliverable-item">📋 Good Faith Effort Documentation</div>
+            <div class="deliverable-item">👥 EEO Compliance Reports</div>
+            <div class="deliverable-item">📈 Small Business Participation Dashboard</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Billing & Claims -->
+      <div class="service-detail" id="billing">
+        <div class="service-detail-content">
+          <span class="section-eyebrow">Service 05</span>
+          <div class="gold-bar"></div>
+          <h2>Billing &amp; Claims Management</h2>
+          <p>
+            When funds aren't moving, everything stops. VGM identifies the source of billing breakdowns, resolves disputes, and implements processes that keep the payment cycle running efficiently — protecting both the owner and the contractor.
+          </p>
+          <p>
+            We also manage formal claims from initial analysis through resolution — whether that means negotiation, escalation, or formal dispute proceedings.
+          </p>
+          <ul class="service-bullets">
+            <li>Invoice review, reconciliation, and processing oversight</li>
+            <li>Billing backlog identification and clearance</li>
+            <li>Payment application review and certification support</li>
+            <li>Billing procedure development and training</li>
+            <li>Certified payroll and prevailing wage compliance</li>
+            <li>Formal claims analysis and documentation</li>
+            <li>Dispute resolution support and negotiation strategy</li>
+          </ul>
+        </div>
+        <div class="service-detail-visual">
+          <h4>Key Deliverables</h4>
+          <div class="deliverables-list">
+            <div class="deliverable-item">💳 Invoice Reconciliation Reports</div>
+            <div class="deliverable-item">📊 Payment Cycle Analysis</div>
+            <div class="deliverable-item">📋 Billing Procedures Manual</div>
+            <div class="deliverable-item">⚖️ Claims Analysis &amp; Quantum Reports</div>
+            <div class="deliverable-item">💼 Certified Payroll Audit Reports</div>
+            <div class="deliverable-item">📈 Accounts Receivable Dashboard</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta-section">
+    <div class="section-container">
+      <div class="cta-inner">
+        <div class="cta-text">
+          <h2>Need Support on a Specific Service?</h2>
+          <p>Tell us about your program. We'll respond with a direct assessment of how VGM can help.</p>
+        </div>
+        <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+          <a href="contact.html" class="btn btn-dark">Request a Consultation</a>
+          <a href="past-performance.html" class="btn btn-outline-gold" style="color:var(--navy); border-color:var(--navy);">View Past Performance</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="section-container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="margin-bottom:0.5rem; display:inline-flex;">
+            <div class="logo-icon">VGM</div>
+            <div class="logo-text">
+              <span class="logo-name">Vested Gold Management</span>
+              <span class="logo-tagline">Program Management &amp; Compliance</span>
+            </div>
+          </a>
+          <p>We solve compliance failures, strengthen internal controls, and manage complex public-sector programs — so funds move, contracts perform, and audits pass.</p>
+          <div class="footer-certifications">
+            <span class="cert-badge">Small Business</span>
+            <span class="cert-badge">MBE</span>
+            <span class="cert-badge">DBE Certified</span>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#program-management">Program Management</a></li>
+            <li><a href="#compliance">Compliance &amp; Auditing</a></li>
+            <li><a href="#contract-admin">Contract Administration</a></li>
+            <li><a href="#workforce">Workforce Development</a></li>
+            <li><a href="#billing">Billing &amp; Claims</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About VGM</a></li>
+            <li><a href="about.html#leadership">Leadership</a></li>
+            <li><a href="past-performance.html">Past Performance</a></li>
+            <li><a href="clients.html">Clients &amp; Partners</a></li>
+            <li><a href="assets/VGM-Capabilities-Statement.pdf">Capabilities Statement</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="contact.html">Request a Consultation</a></li>
+            <li><a href="contact.html">Submit RFP/RFQ</a></li>
+            <li><a href="mailto:info@vestedgoldmanagement.com">info@vestedgoldmanagement.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Vested Gold Management. All rights reserved.</span>
+        <div style="display:flex; gap:1.5rem;">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
