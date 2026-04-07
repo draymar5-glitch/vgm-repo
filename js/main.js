@@ -77,7 +77,7 @@ document.addEventListener('DOMContentLoaded', function () {
       const target = document.getElementById(targetId);
       if (target) {
         e.preventDefault();
-        const offset = 100;
+        const offset = 130;
         const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
         window.scrollTo({ top: top, behavior: 'smooth' });
       }
